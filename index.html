@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alya IPA Repo</title>
+<link rel="icon" href="icon.jpg">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:linear-gradient(160deg,#eaf6ff,#d6ecff 55%,#c3e2fb);color:#27435c;min-height:100vh;display:flex;justify-content:center;padding:28px 16px 48px}
+main{width:100%;max-width:520px;text-align:center}
+.icon{width:150px;height:150px;border-radius:34px;object-fit:cover;box-shadow:0 14px 34px rgba(90,150,205,.35);border:4px solid #fff}
+h1{font-size:32px;margin:18px 0 6px;color:#1d3a52}
+.sub{color:#5b7d99;margin-bottom:24px}
+.btn{display:block;text-decoration:none;font-weight:700;font-size:17px;padding:16px;border-radius:18px;margin:12px 0;transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.primary{background:#4aa3df;color:#fff;box-shadow:0 10px 24px rgba(74,163,223,.4)}
+.delta{background:#fff;color:#27435c;box-shadow:0 8px 20px rgba(90,150,205,.25)}
+.copy{background:rgba(255,255,255,.65);color:#3d6a8f;font-size:15px}
+.apps{margin-top:26px;text-align:left}
+.app{background:rgba(255,255,255,.8);border-radius:20px;padding:16px;display:flex;gap:14px;align-items:center;margin:12px 0;box-shadow:0 8px 20px rgba(90,150,205,.18)}
+.app img{width:58px;height:58px;border-radius:14px}
+.app b{font-size:17px;color:#1d3a52}
+.app span{display:block;color:#6b8aa3;font-size:14px;margin-top:2px}
+.app a{margin-left:auto;background:#e3f1fc;color:#2f7cb8;font-weight:700;text-decoration:none;padding:9px 14px;border-radius:12px;white-space:nowrap}
+footer{margin-top:28px;color:#7d9bb3;font-size:13px}
+footer a{color:#4aa3df}
+</style>
+</head>
+<body>
+<main>
+<img class="icon" src="icon.jpg" alt="Alya IPA Repo icon">
+<h1>Alya IPA Repo</h1>
+<p class="sub">EeveeSpotify &amp; YouMod, straight from GitHub Releases ♡</p>
+
+<a class="btn primary" href="https://altdirect.app/?url=https://raw.githubusercontent.com/GodgamingonYT/ipa-repo/main/apps.json">Add Source via AltDirect</a>
+<button class="btn copy" id="copy" style="width:100%;border:0;cursor:pointer">Copy Source URL</button>
+<a class="btn delta" href="itms-services://?action=download-manifest&amp;url=https://delta.bz/manifest.plist">Install Delta iOS Executor</a>
+
+<div class="apps" id="apps"></div>
+
+<footer>Source auto-updates daily · <a href="https://github.com/GodgamingonYT/ipa-repo">GitHub</a></footer>
+</main>
+<script>
+const SOURCE="https://raw.githubusercontent.com/GodgamingonYT/ipa-repo/main/apps.json";
+document.getElementById("copy").onclick=async e=>{
+  try{await navigator.clipboard.writeText(SOURCE);e.target.textContent="Copied ♡";}
+  catch{prompt("Copy the source URL:",SOURCE);}
+};
+fetch("apps.json").then(r=>r.json()).then(d=>{
+  document.getElementById("apps").innerHTML=d.apps.map(a=>{
+    const v=a.versions[0];
+    return `<div class="app"><img src="${a.iconURL}" alt=""><div><b>${a.name}</b><span>v${v.version} · ${(v.size/1048576).toFixed(0)} MB</span></div><a href="${v.downloadURL}">IPA</a></div>`;
+  }).join("");
+}).catch(()=>{});
+</script>
+</body>
+</html>

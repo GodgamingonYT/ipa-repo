@@ -1,5 +1,9 @@
 # Alya IPA Repo
 
+<img src="icon.jpg" width="120" alt="Alya IPA Repo icon">
+
+**[Open the page](https://godgamingonyt.github.io/ipa-repo/)** — add the source via AltDirect or install Delta.
+
 AltStore / SideStore / Feather source for EeveeSpotify and YouMod IPAs from GitHub Releases.
 
 Add this source URL:

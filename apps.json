@@ -2,6 +2,8 @@
   "name": "Alya IPA Repo",
   "subtitle": "",
   "description": "",
+  "iconURL": "https://raw.githubusercontent.com/GodgamingonYT/ipa-repo/main/icon.jpg",
+  "website": "https://godgamingonyt.github.io/ipa-repo/",
   "apps": [
     {
       "name": "EeveeSpotify",

@@ -1,0 +1,133 @@
+{
+  "name": "Alya IPA Repo",
+  "subtitle": "",
+  "description": "",
+  "apps": [
+    {
+      "name": "EeveeSpotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "Alya",
+      "subtitle": "Spotify with Eevee injected",
+      "localizedDescription": "Spotify but eevee injected",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "9.2.14",
+          "date": "2026-12-31T05:03:51Z",
+          "localizedDescription": "Spotify but eevee injected, Spotify version 9.2.14",
+          "downloadURL": "https://github.com/GodgamingonYT/EeveeSpotifyReincarnated/releases/download/9.2.14/EeveeSpotify-9.2.14.ipa",
+          "size": 143417764,
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "9.2.10",
+          "date": "2026-12-13T13:41:24Z",
+          "localizedDescription": "Spotify but eevee injected",
+          "downloadURL": "https://github.com/GodgamingonYT/EeveeSpotifyReincarnated/releases/download/9.2.10/EeveeSpotify-9.2.10.ipa",
+          "size": 160048112,
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "9.1.90",
+          "date": "2026-10-11T12:30:38Z",
+          "localizedDescription": "Spotify but eevee injected, Spotify version 9.1.90",
+          "downloadURL": "https://github.com/GodgamingonYT/EeveeSpotifyReincarnated/releases/download/9.1.90/EeveeSpotify-9.1.90.ipa",
+          "size": 138403395,
+          "minOSVersion": "16.1"
+        }
+      ]
+    },
+    {
+      "name": "YouMod",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Alya",
+      "subtitle": "YouTube with YouMod tweaks",
+      "localizedDescription": "YouTube with YouMod tweaks injected",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "21.51.1",
+          "date": "2026-12-23T14:47:15Z",
+          "localizedDescription": "YouTube with YouMod tweaks injected",
+          "downloadURL": "https://github.com/GodgamingonYT/YouMod/releases/download/youmod-ipa10/YouMod_21.51.1_v2.0.0.ipa",
+          "size": 161741582,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "21.50.4",
+          "date": "2026-12-14T14:08:16Z",
+          "localizedDescription": "YouTube 21.50.4 with YouMod v2.0.0 tweaks injected. Default plugins included, including YTUHD.",
+          "downloadURL": "https://github.com/GodgamingonYT/YouMod/releases/download/youmod-ipa5/YouMod_21.50.4_v2.0.0.ipa",
+          "size": 139174080,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "21.47.6",
+          "date": "2026-12-05T06:48:48Z",
+          "localizedDescription": "YouTube with YouMod tweaks injected",
+          "downloadURL": "https://github.com/GodgamingonYT/YouMod/releases/download/youmod-ipa4/YouMod_21.47.6_v2.0.0.ipa",
+          "size": 142471341,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.spotify.client",
+      "title": "EeveeSpotify 9.2.14 - 31 Dec 2026",
+      "identifier": "EeveeSpotify-release-9.2.14",
+      "caption": "EeveeSpotify 9.2.14 is available.",
+      "date": "2026-12-31T05:03:51Z",
+      "notify": true,
+      "url": "https://github.com/GodgamingonYT/EeveeSpotifyReincarnated/releases/tag/9.2.14"
+    },
+    {
+      "appID": "com.google.ios.youtube",
+      "title": "YouMod 21.51.1 - 23 Dec 2026",
+      "identifier": "YouMod-release-youmod-ipa10",
+      "caption": "YouMod 21.51.1 is available.",
+      "date": "2026-12-23T14:47:15Z",
+      "notify": true,
+      "url": "https://github.com/GodgamingonYT/YouMod/releases/tag/youmod-ipa10"
+    },
+    {
+      "appID": "com.google.ios.youtube",
+      "title": "YouMod 21.50.4 - 14 Dec 2026",
+      "identifier": "YouMod-release-youmod-ipa5",
+      "caption": "YouMod 21.50.4 is available.",
+      "date": "2026-12-14T14:08:16Z",
+      "notify": true,
+      "url": "https://github.com/GodgamingonYT/YouMod/releases/tag/youmod-ipa5"
+    },
+    {
+      "appID": "com.spotify.client",
+      "title": "EeveeSpotify 9.2.10 - 13 Dec 2026",
+      "identifier": "EeveeSpotify-release-9.2.10",
+      "caption": "EeveeSpotify 9.2.10 is available.",
+      "date": "2026-12-13T13:41:24Z",
+      "notify": true,
+      "url": "https://github.com/GodgamingonYT/EeveeSpotifyReincarnated/releases/tag/9.2.10"
+    },
+    {
+      "appID": "com.google.ios.youtube",
+      "title": "YouMod 21.47.6 - 05 Dec 2026",
+      "identifier": "YouMod-release-youmod-ipa4",
+      "caption": "YouMod 21.47.6 is available.",
+      "date": "2026-12-05T06:48:48Z",
+      "notify": true,
+      "url": "https://github.com/GodgamingonYT/YouMod/releases/tag/youmod-ipa4"
+    },
+    {
+      "appID": "com.spotify.client",
+      "title": "EeveeSpotify 9.1.90 - 11 Oct 2026",
+      "identifier": "EeveeSpotify-release-9.1.90",
+      "caption": "EeveeSpotify 9.1.90 is available.",
+      "date": "2026-10-11T12:30:38Z",
+      "notify": true,
+      "url": "https://github.com/GodgamingonYT/EeveeSpotifyReincarnated/releases/tag/9.1.90"
+    }
+  ]
+}

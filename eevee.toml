@@ -1,0 +1,18 @@
+[github]
+repo = "GodgamingonYT/EeveeSpotifyReincarnated"
+[source]
+name = "Alya IPA Repo"
+[app]
+name = "EeveeSpotify"
+bundle_identifier = "com.spotify.client"
+developer_name = "Alya"
+subtitle = "Spotify with Eevee injected"
+description = "Spotify but eevee injected"
+icon_url = "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+category = "entertainment"
+min_os_version = "16.1"
+[versions]
+asset_pattern = "\\.ipa$"
+max_versions = 0
+[output]
+path = "eevee.json"

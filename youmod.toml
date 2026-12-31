@@ -1,0 +1,20 @@
+[github]
+repo = "GodgamingonYT/YouMod"
+[source]
+name = "Alya IPA Repo"
+[app]
+name = "YouMod"
+bundle_identifier = "com.google.ios.youtube"
+developer_name = "Alya"
+subtitle = "YouTube with YouMod tweaks"
+description = "YouTube with YouMod tweaks injected"
+icon_url = "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
+category = "entertainment"
+min_os_version = "17.0"
+[versions]
+asset_pattern = "^YouMod_.*\\.ipa$"
+version_pattern = "^YouMod_([0-9.]+)_"
+version_source = "filename"
+max_versions = 0
+[output]
+path = "youmod.json"

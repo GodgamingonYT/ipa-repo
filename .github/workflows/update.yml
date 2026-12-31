@@ -20,7 +20,7 @@ jobs:
         run: |
           altgen -c eevee.toml
           altgen -c youmod.toml
-          altgen merge --name "Alya IPA Repo" eevee.json youmod.json -o apps.json
+          altgen merge --name "Alya IPA Repo" --icon-url "https://raw.githubusercontent.com/GodgamingonYT/ipa-repo/main/icon.jpg" --website "https://godgamingonyt.github.io/ipa-repo/" eevee.json youmod.json -o apps.json
           rm -f eevee.json youmod.json
       - name: Commit if changed
         run: |
